@@ -1,0 +1,39 @@
+{
+	"name": "wbs-markdown",
+	"main": "./builds/extension.js",
+	"displayName": "WBS ASCII Markdown",
+	"description": "Renders markdown code blocks with WBS structure",
+	"publisher": "jsenaribeiro",
+	"version": "1.0.9",
+	"engines": {
+		"vscode": "^1.60.0"
+	},
+	"categories": [
+		"Other"
+	],
+	"keywords": [
+		"markdown",
+		"wbs",
+		"md",
+		"viewer"
+	],
+
+	"icon": "img/icon.png",
+	"activationEvents": [
+		"onLanguage:markdown"
+	],
+	"contributes": {
+		"markdown.markdownItPlugins": true
+	},
+	"scripts": {
+		"debug": "npm run compile && code --extensionDevelopmentPath=.",
+		"compile": "tsc -p ./",
+		"watch": "tsc -watch -p ./",
+		"package": "npx vsce package"
+	},
+	"devDependencies": {
+		"@types/vscode": "^1.60.0",
+		"typescript": "^4.3.2",
+		"@vscode/vsce": "^2.15.0"
+	}
+}

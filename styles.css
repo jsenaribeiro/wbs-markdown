@@ -1,0 +1,13 @@
+/* Seu estilo CSS na raiz (styles.css) */
+.markdown-upper-block code {
+	/* Esta é a regra crucial */
+	text-transform: uppercase;
+
+	/* Estilos de bloco para visualização */
+	border: 1px solid #999;
+	background-color: #333;
+	color: #eee;
+	padding: 10px;
+	display: block; /* Garante que o bloco funcione bem */
+	white-space: pre-wrap; /* Para quebrar linhas longas */
+}
